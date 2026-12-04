@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://agustiyan.dev/</loc></url>
+  <url><loc>https://agustiyan.dev/about</loc></url>
   <url><loc>https://agustiyan.dev/articles</loc></url>
   <url><loc>https://agustiyan.dev/articles/swiftui-independent-language-settings</loc></url>
   <url><loc>https://agustiyan.dev/articles/swiftui&apos;s-built-in-property-wrapper</loc></url>
@@ -54,6 +55,7 @@
   <url><loc>https://agustiyan.dev/oop/interface-segregation</loc></url>
   <url><loc>https://agustiyan.dev/oop/dependency-inversion</loc></url>
   <url><loc>https://agustiyan.dev/id</loc></url>
+  <url><loc>https://agustiyan.dev/id/about</loc></url>
   <url><loc>https://agustiyan.dev/id/articles</loc></url>
   <url><loc>https://agustiyan.dev/id/articles/swiftui-independent-language-settings</loc></url>
   <url><loc>https://agustiyan.dev/id/articles/swiftui&apos;s-built-in-property-wrapper</loc></url>
