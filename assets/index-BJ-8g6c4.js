@@ -5662,6 +5662,7 @@ Start as a single spark and grow into a river of light. Lumen Drift is a surviva
 - **Nights that grow harder**, with kings of the dark rising to stop you
 - **Ultimates** such as Starburst, Sanctuary and Lightfall, charged as you fight
 - **Embers** earned every run, spent in the Sanctum on permanent upgrades, new Lights and trails
+- **Game Center leaderboards** for longest survival, furthest Night and most banished
 - **Original music and sound**, made for the game
 - Plays offline
 
@@ -5801,40 +5802,46 @@ All payments are processed by Apple. I never receive your payment details. When 
 
 ---
 
-## 6. Analytics
+## 6. Game Center
+
+If you're signed in to Game Center, the game sends your best survival time, furthest Night and most enemies banished to Apple's Game Center leaderboards. Other Game Center players can see your scores alongside your Game Center nickname. Game Center is run by Apple under Apple's privacy policy, and you can manage or turn it off in Settings > Game Center.
+
+---
+
+## 7. Analytics
 
 The game does not include its own analytics. If you have chosen to share analytics with app developers in your device settings, Apple may provide me with aggregated, anonymous information such as crash reports, device types and iOS versions. I use it only to fix problems and improve the game.
 
 ---
 
-## 7. Third-party services
+## 8. Third-party services
 
-- Apple App Store and In-App Purchase, see [Apple's Privacy Policy](https://www.apple.com/legal/privacy/)
+- Apple App Store, In-App Purchase and Game Center, see [Apple's Privacy Policy](https://www.apple.com/legal/privacy/)
 - Google AdMob and Google's consent tools, see [Google's Privacy Policy](https://policies.google.com/privacy)
 
 I don't sell your personal information, and I don't share it with anyone other than these services as described above.
 
 ---
 
-## 8. Your rights
+## 9. Your rights
 
 Because I don't keep personal information about you on any server, there is nothing for me to access, correct or delete on my side, apart from emails you send me, which I'll delete on request. You can erase your game data by deleting the game. For data collected by Google for advertising, use the choices described in section 4, or Google's own privacy controls.
 
 ---
 
-## 9. Children's privacy
+## 10. Children's privacy
 
 Lumen Drift is not directed at children under 13, and I don't knowingly collect personal information from them. If you believe a child under 13 has sent me personal information, contact me and I'll delete it.
 
 ---
 
-## 10. Changes to this policy
+## 11. Changes to this policy
 
 I may update this policy as the game changes. The date at the top shows the latest version. If you keep playing after a change, the updated policy applies.
 
 ---
 
-## 11. Contact
+## 12. Contact
 
 If you have questions about this Privacy Policy, email support@agustiyan.dev.
 `;function oE(t){const i=t.match(/^---\r?\n([\s\S]*?)\r?\n---/);if(!i)return{meta:{},content:t};const r={};for(const l of i[1].split(`
