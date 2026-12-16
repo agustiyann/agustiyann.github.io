@@ -55,6 +55,54 @@
   <url><loc>https://agustiyan.dev/oop/liskov-substitution</loc></url>
   <url><loc>https://agustiyan.dev/oop/interface-segregation</loc></url>
   <url><loc>https://agustiyan.dev/oop/dependency-inversion</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/what-is-spring-boot</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/project-structure</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/dependency-injection</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/bean-lifecycle</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/auto-configuration</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/configuration-properties</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/rest-controllers</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/validation-error-handling</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/api-versioning</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/http-clients</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/spring-data-jpa</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/transactions</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/database-migrations</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/spring-security</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/testing</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/actuator-observability</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/resilience</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/virtual-threads</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/packaging-deployment</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/version-history</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/migrate-2-to-3</loc></url>
+  <url><loc>https://agustiyan.dev/spring-boot/migrate-3-to-4</loc></url>
+  <url><loc>https://agustiyan.dev/terraform</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/what-is-terraform</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/providers-and-versions</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/core-workflow</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/reading-a-plan</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/resources-and-dependencies</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/variables-and-outputs</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/data-sources</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/count-and-for-each</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/lifecycle-rules</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/state</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/remote-state</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/drift</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/refactoring</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/vpc-network</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/app-on-aws</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/iam-and-secrets</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/modules</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/environments</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/testing</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/ci-cd</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/migration-plan</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/importing-resources</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/bulk-import</loc></url>
+  <url><loc>https://agustiyan.dev/terraform/ownership</loc></url>
   <url><loc>https://agustiyan.dev/id</loc></url>
   <url><loc>https://agustiyan.dev/id/about</loc></url>
   <url><loc>https://agustiyan.dev/id/articles</loc></url>
@@ -110,4 +158,52 @@
   <url><loc>https://agustiyan.dev/id/oop/liskov-substitution</loc></url>
   <url><loc>https://agustiyan.dev/id/oop/interface-segregation</loc></url>
   <url><loc>https://agustiyan.dev/id/oop/dependency-inversion</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/what-is-spring-boot</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/project-structure</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/dependency-injection</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/bean-lifecycle</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/auto-configuration</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/configuration-properties</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/rest-controllers</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/validation-error-handling</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/api-versioning</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/http-clients</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/spring-data-jpa</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/transactions</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/database-migrations</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/spring-security</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/testing</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/actuator-observability</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/resilience</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/virtual-threads</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/packaging-deployment</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/version-history</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/migrate-2-to-3</loc></url>
+  <url><loc>https://agustiyan.dev/id/spring-boot/migrate-3-to-4</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/what-is-terraform</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/providers-and-versions</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/core-workflow</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/reading-a-plan</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/resources-and-dependencies</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/variables-and-outputs</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/data-sources</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/count-and-for-each</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/lifecycle-rules</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/state</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/remote-state</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/drift</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/refactoring</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/vpc-network</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/app-on-aws</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/iam-and-secrets</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/modules</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/environments</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/testing</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/ci-cd</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/migration-plan</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/importing-resources</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/bulk-import</loc></url>
+  <url><loc>https://agustiyan.dev/id/terraform/ownership</loc></url>
 </urlset>
